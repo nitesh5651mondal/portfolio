@@ -1,0 +1,73 @@
+{
+  "theme": "dark",
+  "archetype": "Electric & Neon adapted for Technical Brutalism",
+  "colors": {
+    "background": "#050505",
+    "surface": "#0C0C0C",
+    "surface_hover": "#151515",
+    "accent_primary": "#00F0FF",
+    "accent_secondary": "#003333",
+    "text_primary": "#F2F2F2",
+    "text_secondary": "#8A8A8A",
+    "border": "rgba(255, 255, 255, 0.1)"
+  },
+  "typography": {
+    "heading_font": "Anton",
+    "body_font": "JetBrains Mono",
+    "rules": [
+      "Headings must use Anton for a massive, blocky, brutalist impact.",
+      "Headings must be strictly UPPERCASE.",
+      "Body and Code snippets use JetBrains Mono for the terminal/dev aesthetic.",
+      "Never use Inter, Roboto, Space Grotesk, or generic sans for headings."
+    ]
+  },
+  "layouts": {
+    "grid": "Bento 'Tetris' Grid (Mode A) for the project showcase to create asymmetry and visual tension.",
+    "spacing": "Generous spacing. Use p-8, p-12, py-24, py-32 to give elements breathing room. Containers with borders must have internal padding.",
+    "alignment": "Never center by default. Use explicit alignment and hierarchy. Left-align dense content."
+  },
+  "components": {
+    "hero": "Full screen (min-h-screen). Background contains the interactive canvas particle portrait of the user. Foreground has massive kinetic typography (framer-motion) introducing Nitesh Mondal.",
+    "skills": "Infinite scroll marquee (react-fast-marquee) using huge outline text for technical stacks (React, Python, AWS, etc.).",
+    "projects": "Dark bento-box cards. Each card has a 1px border (border-white/10). On hover, subtle cyan glow and image reveal/zoom. Use Mode A Tetris grid.",
+    "experience": "Terminal-style layout for Internships and Certifications. Use monospace typography, bracket [ ] decorators, and ON/OFF toggles/percentage displays for a 'code' feel.",
+    "contact_footer": "100vh section. Features a gigantic 'SAY HELLO' in Anton. Includes terminal-like local time display and static CTA buttons for Email, GitHub, LinkedIn, and Resume PDF download."
+  },
+  "motion": {
+    "scroll": "Lenis smooth scroll is MANDATORY for momentum.",
+    "interactions": "Hover states on buttons should have a cyan terminal glitch or bracket `[ ]` effect. Micro-animations are required for all interactive elements.",
+    "3d_libraries": "Use raw HTML5 <canvas> and requestAnimationFrame for the particle portrait, or react-tsparticles for simplicity. Repulse particles on mouse hover."
+  },
+  "images": {
+    "project_1": {
+      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxBSSUyMGRhc2hib2FyZCUyMGRhcmt8ZW58MHx8fHwxNzk0NDAwNjkwfDA&ixlib=rb-4.1.0&q=85",
+      "category": "projects",
+      "description": "AI Learning Platform Dashboard"
+    },
+    "project_2": {
+      "url": "https://images.unsplash.com/photo-1789289779061-2fb536bbe64f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwyfHxjaXR5JTIwbWFwJTIwZGF0YSUyMGRhcmt8ZW58MHx8fHwxNzk0NDAwNjkwfDA&ixlib=rb-4.1.0&q=85",
+      "category": "projects",
+      "description": "Civic Grievance Platform / Map Data"
+    },
+    "project_3": {
+      "url": "https://images.unsplash.com/photo-1776329255945-15212b50cd7f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxiaW9tZXRyaWMlMjBzY2FuJTIwZmFjZXxlbnwwfHx8fDE3OTQ0MDA2OTB8MA&ixlib=rb-4.1.0&q=85",
+      "category": "projects",
+      "description": "Face-recognition attendance"
+    },
+    "project_4": {
+      "url": "https://images.unsplash.com/photo-1580014317999-e9f1936787a5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjYXIlMjBkYXJrfGVufDB8fHx8MTc5NDQwMDY5MHww&ixlib=rb-4.1.0&q=85",
+      "category": "projects",
+      "description": "Car Price Prediction ML"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use standard JS/JSX, NOT TSX. Ensure all code is written in plain Javascript/React syntax.",
+    "NEVER use complete transparent backgrounds for overlays, dropdowns, or headers. Use bg-black/80 with backdrop-blur-xl (Glassmorphism).",
+    "Build a static site without backend dependencies (no server forms). Contact buttons should use mailto: or absolute links to external profiles.",
+    "Add 'data-testid' to ALL interactive elements (buttons, links, toggles) for robust automated testing.",
+    "Implement the interactive particle portrait using HTML Canvas API or a particle library. The image provided by the user must be represented via moving, reactive dots.",
+    "Use pure Tailwind CSS for structural grid layouts to achieve the Awwwards-style asymmetry (do not rely on rigid Shadcn Cards for main layouts, customize heavily).",
+    "Ensure 'Resume PDF download' button is highly visible in the Contact section."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight. Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients. Don't make generic centered layouts, simplistic gradients, and uniform styling. Create depth through layered design elements with z-index hierarchy. Use glass-morphism effects with backdrop filters (12-24px blur). You MUST NOT apply universal transition (e.g., transition: all). You MUST NOT center align the app container. Always use modern button styles like pill-shaped, or sharp button with interaction animations. NEVER use AI assistant Emoji characters like robot/brain for icons. Every interaction needs micro-animations. Use 2-3x more spacing than feels comfortable. Prioritize using pre-existing components from src/components/ui when applicable."
+}
