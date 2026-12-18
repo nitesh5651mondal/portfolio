@@ -216,7 +216,9 @@ export const CERTIFICATIONS = [
 ];
 
 export const ACTIVITIES = [
-    "Volunteer — SOA Proxima 6.0",
+    "Odisha Innovate 3.0 Hackathon Winner",
+    "Top 30 Finalist at Abhinya 3.0 Project Showcase",
+    "Volunteer, SOA Proxima 6.0",
     "Active participant in technical communities and hackathons",
     "Competitive Programming and Open Source Learning",
 ];
