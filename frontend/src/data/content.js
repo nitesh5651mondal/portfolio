@@ -2,7 +2,7 @@ export const IDENTITY = {
     name: "NITESH MONDAL",
     roles: ["Cloud Computing", "AI/ML Engineer", "Software Development Engineer"],
     heroRoles: ["CLOUD ENGINEER", "AI/ML ENGINEER", "SOFTWARE DEVELOPMENT ENGINEER"],
-    location: "Dhanbad, Jharkhand, IN",
+    location: "Bhubaneswar, Odisha, IN",
     phone: "+91 9608532973",
     email: "mondalnitesh2000@gmail.com",
     linkedin: "https://www.linkedin.com/in/nitesh-mondal-507b7736b",
